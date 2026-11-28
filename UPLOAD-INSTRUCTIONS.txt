@@ -1,64 +1,23 @@
-F PROS / DSFE PART A — RELEASE 28 NOVEMBER 2026
+F PROS | JANUARY 2027 | R4 VISUAL REVISION EDITION
 
-This is a complete, standalone static website. Do not upload the ZIP itself.
-All required files sit in the same directory as index.html. No build, npm,
-Git LFS, third-party CDN or folder creation is needed. Keep the exact names.
+RECOMMENDED — GITHUB DESKTOP (Windows or Mac)
+1. Download and extract this ZIP. Keep the extracted files together.
+2. Open GitHub Desktop (https://desktop.github.com/) and sign in. File > Clone repository; select your existing F Pros repository, or your new FPros2027 repository. If the repository has no commits, initialise it with a README on GitHub first.
+3. In GitHub Desktop choose Repository > Show in Explorer/Finder. Back up the existing folder and export study progress from the old site if possible.
+4. Copy ALL extracted files directly into that local repository directory (not into another folder). Replace matching filenames. Do not remove the .git directory. The .nojekyll file is included; show hidden files if necessary.
+5. Review the Changes tab. Commit to main with summary: F Pros R4 visual revision edition. Click Push origin.
+6. On GitHub, Settings > Pages > Deploy from a branch > main > /(root) > Save, if not already configured. Check Actions for a successful Pages deployment.
+7. Open the website at its existing Pages URL, add ?v=20261128r4#reader. The header must read VISUAL REVISION EDITION · R4. If an older version displays, try private browsing, then export progress before clearing old site data.
+8. Check the Chapter reader: select C, Domain 1, p. 9. Study text & tables displays a branch/pathway table; Original visual displays the exact source page. Open the Clinical image atlas, select a page, tap to zoom. Open SBA practice and answer a question. Check Revision plan and PDF library.
 
-BACK UP FIRST
-1. Open https://github.com/drowenkam/DSFE-Fpros (confirm this is your repository).
-2. Save any existing question-bank progress if the old site supports export.
-3. In Code, choose the green Code button > Download ZIP to retain a backup.
-4. Check Settings > Pages > Build and deployment. The recommended configuration
-   is Deploy from a branch, main (or your actual publishing branch), /(root).
-   If your current source is /docs, upload all files to that folder instead,
-   or deliberately switch Pages to /(root). Never mix source locations.
+BROWSER UPLOAD FALLBACK
+Use BROWSER-BATCHES.txt: upload each listed group and commit separately. All individual files are under 8 MB, but the total visual library is large. Put every file in the same publishing directory; upload the website shell last. A new repository does not change upload limits.
 
-RECOMMENDED: GITHUB DESKTOP (CLEAN REPLACEMENT)
-1. Extract this ZIP. Open the extracted folder; index.html must be visible.
-2. In GitHub Desktop, File > Clone repository; choose DSFE-Fpros.
-3. Repository > Show in Finder/Explorer. Confirm the repository and branch.
-4. Remove the old website content from the publishing directory, NOT .git.
-   Retain unrelated files, .github, custom-domain CNAME and repository metadata.
-   Paste every extracted file into the publishing directory (root or docs).
-   Replace files with matching names. If in doubt, leave unrelated files alone.
-5. Review the Changes list. Summary: F Pros final revision update 2026-11-28.
-   Commit to the publishing branch, then Push origin. Do not force push.
-6. Settings > Pages: verify the chosen branch and folder; open Actions to check
-   the Pages deployment is successful. Existing site address should stay the same.
-
-ALTERNATIVE: GITHUB WEBSITE (NO DESKTOP APP)
-1. Unzip, select the actual files (not the outer folder or the ZIP).
-2. Go to the publishing branch and root (or docs, as configured).
-3. Add file > Upload files. Drag in all extracted files; commit changes.
-   If upload fails, upload PDFs in two smaller batches, then upload index.html,
-   app.js, bank.js, notes-data.js, site.css, sw.js and the alias HTML files last.
-   Existing same-name files are replaced on commit. Old unreferenced files can
-   remain; they are not used by the new homepage. Do not delete the repository.
-4. Verify Settings > Pages and Actions as above.
-
-CHECK THE DEPLOYMENT
-- Visit https://drowenkam.github.io/DSFE-Fpros/?v=20261128r2#home
-- The heading should say 28 NOV 2026 / FINAL REVISION PLAN + RESOURCES.
-- SBA practice: Books I + II, all domains, Uncheck “Reserve final 180” and select All matching = 2,000 available.
-  Add Extra TMD = 2,040; Domain 8 alone = 140 with all three books selected.
-- Submit one answer, check feedback, next/previous, reload and check progress.
-- Chapter reader: open Domain 8 and Domain 1 in final supplement; search within.
-- PDF library: open all 10 PDFs. Historical pages 1–137 and 138–273 are split
-  for the GitHub browser limit. Cross-part links in historical PDF may not work.
-- Revision plan: choose 2 / 2.5 / 3 hours; launch the current week's unattempted questions, read linked chapters, review flags, and open two timed 90-item mock sessions (120 minutes each). Progress is automatically calculated from attempted IDs.
-- On iPhone/iPad, open Safari, Dashboard > Save all resources offline, wait for
-  completion, then test with Airplane Mode. Add to Home Screen if desired.
-  iOS may reclaim cache storage; keep downloaded PDFs as a fallback.
-- If old layout persists, try a private window first. Export progress before
-  clearing site data; old service workers and cached files can cause stale UI.
-  The new release stores scores under a new key because items were amended.
-  Scores do not sync between devices; export/import from this release is provided.
-
-TESTING LIMITS
-All 2,040 IDs, five non-empty options, matching keys for the 2,000 main items,
-PDF file sizes, source page counts and selected split-PDF renders were checked.
-Static JS syntax was checked. Live GitHub deployment and native Safari/offline
-behavior must be tested after upload; local browser navigation was blocked by
-this environment. The chapter reader uses extracted text; original PDFs retain
-figures and tables. Questions/answers are from the latest educational PDFs,
-not independently specialist-validated. Historical recalls are unauthenticated.
+CONTENT AND LIMITATIONS
+- 567 original visual pages (177 + 273 + 117), 145 automatically recovered HTML tables, 253 extracted illustration panels, 58 on-demand visual asset files, 2,040 unchanged question IDs, the 912-page combined SBA PDF, individual SBA PDFs, and the 140-question TMD collection.
+- Original visual view preserves exact source layout. Study text is an automated reflow, and not all complex tables or diagram labels can be accurately reconstructed. Always consult the original visual or source PDF for exact detail. This is a presentation redesign, not a new clinical-content audit.
+- Old R2/R3 progress backups with the same question IDs can be imported; active sessions are not migrated. Progress is stored locally per browser and origin, not synced to GitHub. Export before changing repositories or clearing storage.
+- Original historical answer PDF has been split into six smaller files; original cross-part PDF links may not work. Website source-page links use the correct local part and page.
+- Visual assets load on demand; Save all resources offline downloads the entire expanded library. Keep original PDFs locally if your browser reclaims storage.
+- Browser component tests used an isolated document with packaged scripts/images preloaded; live hosting, service-worker networking and Safari have not been tested. Check actual deployment and offline operation on your devices.
+- Source illustrations may contain third-party material. Check your rights to publish them and avoid exposing confidential patient material before using a public repository.
