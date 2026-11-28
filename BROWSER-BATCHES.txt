@@ -1,0 +1,128 @@
+F PROS R4 | Browser upload fallback
+All files go to the SAME repository root. Do not upload the ZIP.
+Commit each group separately. The final group contains the website shell and must be uploaded last.
+GitHub Desktop is strongly preferred because this visual edition has many files.
+
+BATCH 01 (7.95 MB)
+history-r3-5.pdf
+tmd-140.pdf
+
+BATCH 02 (8.00 MB)
+history-r3-4.pdf
+visual-notebook-01.js
+
+BATCH 03 (7.99 MB)
+notebook.pdf
+visual-supplement-12.js
+
+BATCH 04 (7.95 MB)
+history-r3-1.pdf
+visual-supplement-07.js
+
+BATCH 05 (7.90 MB)
+history-r3-6.pdf
+combined-sba.pdf
+book1-questions.pdf
+
+BATCH 06 (7.93 MB)
+history-r3-3.pdf
+visual-supplement-09.js
+visual-notebook-18.js
+
+BATCH 07 (7.88 MB)
+history-r3-2.pdf
+visual-supplement-05.js
+visual-historical-24.js
+
+BATCH 08 (7.75 MB)
+visual-supplement-06.js
+visual-supplement-04.js
+visual-supplement-10.js
+book2-questions.pdf
+
+BATCH 09 (7.85 MB)
+visual-historical-02.js
+visual-supplement-02.js
+visual-historical-19.js
+book1-answers.pdf
+visual-historical-28.js
+
+BATCH 10 (7.99 MB)
+visual-supplement-03.js
+visual-historical-09.js
+visual-supplement-01.js
+visual-historical-22.js
+
+BATCH 11 (7.97 MB)
+visual-historical-11.js
+visual-notebook-02.js
+visual-supplement-11.js
+visual-historical-13.js
+
+BATCH 12 (7.92 MB)
+visual-historical-21.js
+visual-supplement-08.js
+visual-notebook-09.js
+visual-notebook-11.js
+
+BATCH 13 (7.76 MB)
+visual-notebook-05.js
+visual-historical-04.js
+visual-historical-07.js
+visual-historical-12.js
+
+BATCH 14 (7.50 MB)
+visual-notebook-16.js
+visual-historical-03.js
+visual-notebook-07.js
+visual-historical-14.js
+
+BATCH 15 (7.87 MB)
+visual-historical-17.js
+visual-notebook-03.js
+visual-notebook-12.js
+visual-historical-08.js
+book2-answers.pdf
+
+BATCH 16 (7.68 MB)
+visual-historical-06.js
+visual-notebook-15.js
+visual-historical-10.js
+visual-historical-18.js
+supplement.pdf
+
+BATCH 17 (6.79 MB)
+visual-historical-05.js
+visual-notebook-04.js
+visual-historical-16.js
+visual-notebook-14.js
+
+BATCH 18 (7.98 MB)
+visual-notebook-08.js
+visual-notebook-17.js
+visual-notebook-13.js
+visual-historical-15.js
+visual-historical-20.js
+
+BATCH 19 (7.17 MB)
+visual-historical-01.js
+visual-notebook-10.js
+visual-notebook-06.js
+visual-historical-27.js
+visual-historical-23.js
+
+BATCH 20 (2.63 MB)
+visual-historical-25.js
+visual-historical-26.js
+
+BATCH 21 (3.78 MB) — WEBSITE LAST
+notes.html
+bank.js
+index.html
+visual-index.js
+sw.js
+app.js
+.nojekyll
+dashboard.html
+site.css
+sba.html
